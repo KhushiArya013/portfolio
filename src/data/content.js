@@ -55,7 +55,7 @@ export const projects = [
       'Groq Llama 3 API with structured JSON output parsing for resume text extraction and ATS-style analysis.',
     ],
     stack: ['Python', 'FastAPI', 'React.js', 'Vite', 'REST APIs', 'Google OAuth 2.0'],
-    github: '',
+    github: 'https://github.com/KhushiArya013/Resume-JDMatcher',
     live: '',
   },
   {
@@ -70,7 +70,7 @@ export const projects = [
       'A Driver Earnings Dashboard with peak-hour and demand-zone analytics.',
     ],
     stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.IO', 'JWT', 'Zustand', 'Vite'],
-    github: '',
+    github: 'https://github.com/KhushiArya013/ridesync',
     live: '',
   },
   {
@@ -84,7 +84,7 @@ export const projects = [
       'Contributed to wiring the React.js frontend to the contracts.',
     ],
     stack: ['Solidity', 'Ethers.js', 'React.js', 'Node.js', 'Express.js', 'IPFS', 'MetaMask'],
-    github: '',
+    github: 'https://github.com/KhushiArya013/stable_coins',
     live: '',
   },
 ]
