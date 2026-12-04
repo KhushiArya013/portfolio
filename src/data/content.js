@@ -9,6 +9,7 @@ export const profile = {
   email: 'khushia0705@gmail.com',
   github: 'https://github.com/KhushiArya013',
   linkedin: 'https://www.linkedin.com/in/khushi-arya-aa1515327',
+  reposUrl: 'https://github.com/KhushiArya013?tab=repositories', // card fallback link
   resume: '/Khushi_Arya_Resume.pdf', // replace the PDF in /public with the same name
   college: 'Indian Institute of Information Technology, Lucknow',
   degree: 'B.Tech in Information Technology',
